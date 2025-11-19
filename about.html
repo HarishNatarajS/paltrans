@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>About Us — Paltrans Logistics</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Styles for animations -->
+    <style>
+      .fade {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity 0.9s ease, transform 0.9s ease;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <!-- ========== NAVBAR ========== -->
+    <header class="bg-white shadow sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <a href="index.html" class="flex items-center gap-3">
+            <img
+              src="paltrans_logo.png"
+              alt="Paltrans Logo"
+              class="w-10 h-10 rounded-md object-cover"
+            />
+            <span class="font-semibold text-lg text-gray-700"
+              >Paltrans Logistics</span
+            >
+          </a>
+
+          <!-- Desktop Menu -->
+          <nav class="hidden md:flex gap-8 text-gray-700 font-medium">
+            <a href="index.html" class="hover:text-red-600">Home</a>
+            <a href="about.html" class="hover:text-red-600 text-red-600"
+              >About</a
+            >
+            <a href="services.html" class="hover:text-red-600">Services</a>
+            <a href="contact.html" class="hover:text-red-600">Contact</a>
+          </nav>
+
+          <!-- Mobile Button -->
+          <button id="menuBtn" class="md:hidden">
+            <svg
+              class="w-7 h-7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav id="mobileMenu" class="hidden md:hidden bg-white border-t">
+        <a href="index.html" class="block px-4 py-3 hover:bg-gray-100">Home</a>
+        <a href="about.html" class="block px-4 py-3 hover:bg-gray-100">About</a>
+        <a href="services.html" class="block px-4 py-3 hover:bg-gray-100"
+          >Services</a
+        >
+        <a href="contact.html" class="block px-4 py-3 hover:bg-gray-100"
+          >Contact</a
+        >
+      </nav>
+    </header>
+
+    <!-- ========== HERO BANNER ========== -->
+    <section class="relative w-full aspect-[3.748]">
+      <img
+        src="slider_3_1.png"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 flex items-center justify-center"
+      >
+        <h1
+          class="text-3xl md:text-5xl text-white font-extrabold drop-shadow-lg tracking-wide"
+        >
+          About us
+        </h1>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT TEXT SECTION ========== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <h2 class="text-3xl font-bold mb-5 fade">Who We Are</h2>
+
+      <p class="text-gray-700 leading-relaxed fade max-w-3xl">
+        Paltrans Logistics Pte Ltd was founded in 2011 with the mission of
+        providing reliable, efficient and professional logistics services across
+        Singapore. Over the years, we have built a strong reputation through our
+        commitment to timely delivery, secure handling and customer
+        satisfaction.
+      </p>
+
+      <p class="text-gray-700 leading-relaxed mt-4 fade max-w-3xl">
+        With a dedicated team and a well-maintained fleet, we support a wide
+        range of containerized transportation, warehouse management and cargo
+        handling services for businesses of all sizes.
+      </p>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <h2 class="text-3xl font-bold mb-8 fade">Our Certifications</h2>
+
+      <div
+        class="grid grid-cols-2 md:grid-cols-4 gap-6 place-items-center fade"
+      >
+        <div
+          class="bg-white p-6 rounded-xl shadow border w-40 h-40 flex items-center justify-center"
+        >
+          <img src="c1.jpg" alt="BizSafe Logo" />
+        </div>
+
+        <div
+          class="bg-white p-6 rounded-xl shadow border w-40 h-40 flex items-center justify-center"
+        >
+          <img src="c2.jpeg" alt="ISO Certification" />
+        </div>
+
+        <div
+          class="bg-white p-6 rounded-xl shadow border w-40 h-40 flex items-center justify-center"
+        >
+          <img src="c4.jpeg" alt="CDAS Logo" />
+        </div>
+
+        <div
+          class="bg-white p-6 rounded-xl shadow border w-40 h-40 flex items-center justify-center"
+        >
+          <img src="c3.png" alt="CDAS Logo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MISSION & VISION ========== -->
+    <section class="bg-white shadow-inner">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid md:grid-cols-2 gap-12"
+      >
+        <!-- Mission -->
+        <div class="fade">
+          <h3 class="text-2xl font-bold mb-4">Our Mission</h3>
+          <p class="text-gray-700 leading-relaxed">
+            To deliver reliable, high-quality logistics services at competitive
+            cost while ensuring safety, transparency and consistent customer
+            satisfaction.
+          </p>
+        </div>
+
+        <!-- Vision -->
+        <div class="fade">
+          <h3 class="text-2xl font-bold mb-4">Our Vision</h3>
+          <p class="text-gray-700 leading-relaxed">
+            To become the preferred logistics partner in Singapore by providing
+            fast, secure, and innovative supply chain solutions built on trust
+            and experience.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section
+      class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 fade text-center"
+    >
+      <!-- Title -->
+      <h2 class="text-3xl font-bold mb-6">Team Working at Warehouse</h2>
+
+      <div class="flex justify-center">
+        <img
+          src="hbtm_1.png"
+          alt="Team working at warehouse"
+          class="rounded-2xl shadow-lg w-full max-w-[568px] h-auto object-contain"
+        />
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-gray-900 text-gray-200 mt-12">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid md:grid-cols-3 gap-8"
+      >
+        <div>
+          <h2 class="text-xl font-bold mb-2">Paltrans Logistics</h2>
+          <p class="text-gray-400">
+            Reliable logistics and transportation solutions across Singapore.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-semibold mb-2">Quick Links</h3>
+          <ul class="text-gray-300 space-y-2">
+            <li><a href="index.html" class="hover:text-red-400">Home</a></li>
+            <li><a href="about.html" class="hover:text-red-400">About</a></li>
+            <li>
+              <a href="services.html" class="hover:text-red-400">Services</a>
+            </li>
+            <li>
+              <a href="contact.html" class="hover:text-red-400">Contact</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold mb-2">Contact</h3>
+          <p class="text-gray-300">11 Tuas Bay Close<br />Singapore 636996</p>
+          <p class="text-gray-300 mt-2">📞 +65 6266 1173</p>
+          <p class="text-gray-300">📧 cs@paltrans.com.sg</p>
+        </div>
+      </div>
+
+      <div
+        class="text-center text-sm text-gray-500 py-4 border-t border-gray-800"
+      >
+        © <span id="year"></span> Paltrans Logistics Pte Ltd. All rights
+        reserved.
+      </div>
+    </footer>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script>
+      // year
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // mobile menu toggle
+      const btn = document.getElementById("menuBtn");
+      const menu = document.getElementById("mobileMenu");
+      btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+
+      // fade-in animation
+      document.addEventListener("DOMContentLoaded", () => {
+        const elements = document.querySelectorAll(".fade");
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.style.opacity = 1;
+                entry.target.style.transform = "translateY(0)";
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+
+        elements.forEach((el) => observer.observe(el));
+      });
+    </script>
+  </body>
+</html>

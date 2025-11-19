@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Services — Paltrans Logistics</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fade animation -->
+    <style>
+      .fade {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity 0.9s ease, transform 0.9s ease;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <!-- ========== NAVBAR ========== -->
+    <header class="bg-white shadow sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <a href="index.html" class="flex items-center gap-3">
+            <img
+              src="paltrans_logo.png"
+              alt="Paltrans Logo"
+              class="w-10 h-10 rounded-md object-cover"
+            />
+            <span class="text-lg font-semibold">Paltrans Logistics</span>
+          </a>
+
+          <nav class="hidden md:flex gap-8 text-gray-700 font-medium">
+            <a href="index.html" class="hover:text-red-600">Home</a>
+            <a href="about.html" class="hover:text-red-600">About</a>
+            <a href="services.html" class="hover:text-red-600 text-red-600"
+              >Services</a
+            >
+            <a href="contact.html" class="hover:text-red-600">Contact</a>
+          </nav>
+
+          <button id="menuBtn" class="md:hidden">
+            <svg
+              class="w-7 h-7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav id="mobileMenu" class="hidden md:hidden bg-white border-t">
+        <a href="index.html" class="block px-4 py-3 hover:bg-gray-100">Home</a>
+        <a href="about.html" class="block px-4 py-3 hover:bg-gray-100">About</a>
+        <a href="services.html" class="block px-4 py-3 hover:bg-gray-100"
+          >Services</a
+        >
+        <a href="contact.html" class="block px-4 py-3 hover:bg-gray-100"
+          >Contact</a
+        >
+      </nav>
+    </header>
+
+    <!-- ========== HERO BANNER ========== -->
+    <section class="relative w-full aspect-[3.748]">
+      <img
+        src="slide2_new.png"
+        class="absolute inset-0 w-full h-full object-cover"
+      />
+      <div
+        class="absolute inset-0 bg-black/40 flex items-center justify-center"
+      >
+        <h1
+          class="text-3xl md:text-5xl text-white font-extrabold drop-shadow-lg tracking-wide"
+        >
+          Our Services
+        </h1>
+      </div>
+    </section>
+
+    <!-- ========== INTRO SECTION ========== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <h2 class="text-3xl font-bold fade mb-4">What We Offer</h2>
+      <p class="text-gray-700 max-w-3xl fade">
+        Our logistics solutions are built on trust, reliability, and years of
+        experience. Whether you need container trucking, warehousing, or trained
+        labour for cargo handling, Paltrans Logistics brings you safe, fast, and
+        cost-effective operations.
+      </p>
+    </section>
+
+    <!-- ========== SERVICE 1: WAREHOUSE ========== -->
+    <section id="warehouse" class="bg-white py-14 shadow-inner">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="flex justify-center">
+          <img
+            src="wharehouse.png"
+            class="rounded-2xl shadow-lg fade w-full max-w-[260px] object-contain"
+            alt="Warehouse Storage"
+          />
+        </div>
+
+        <div class="fade">
+          <h3 class="text-2xl font-bold">Warehouse & Distribution</h3>
+          <p class="mt-3 text-gray-700">
+            Our fully maintained warehouse ensures safe storage with modern
+            tools, temperature control, and secure access. We provide inventory
+            management, palletizing, sorting, and efficient distribution across
+            Singapore.
+          </p>
+          <ul class="mt-5 space-y-2 text-gray-700">
+            <li>✔ Secure storage</li>
+            <li>✔ Stock & inventory management</li>
+            <li>✔ Efficient distribution channels</li>
+            <li>✔ CCTV monitored premises</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICE 2: TRUCKING ========== -->
+    <section id="trucking" class="py-14">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="fade">
+          <h3 class="text-2xl font-bold">Container Trucking</h3>
+          <p class="mt-3 text-gray-700">
+            Our reliable trucking service ensures your containers reach their
+            destination on time. With a strong fleet and experienced drivers, we
+            guarantee safe, fast, and secure deliveries.
+          </p>
+
+          <ul class="mt-5 space-y-2 text-gray-700">
+            <li>✔ Well maintained prime movers</li>
+            <li>✔ GPS-tracked fleet</li>
+            <li>✔ Experienced drivers</li>
+            <li>✔ Island-wide delivery</li>
+          </ul>
+        </div>
+
+        <div class="flex justify-center">
+          <img
+            src="HSCT.png"
+            class="rounded-2xl shadow-lg fade w-full max-w-[260px] object-contain"
+            alt="Container Truck"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICE 3: LOADING/UNLOADING ========== -->
+    <section id="loading" class="bg-white py-14 shadow-inner">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="flex justify-center">
+          <img
+            src="lod.png"
+            class="rounded-2xl shadow-lg fade w-full max-w-[260px] object-contain"
+            alt="Loading and unloading"
+          />
+        </div>
+
+        <div class="fade">
+          <h3 class="text-2xl font-bold">Loading & Unloading Services</h3>
+          <p class="mt-3 text-gray-700">
+            Our trained workers are equipped with proper tools to handle
+            containers and cargo safely, whether it is manual handling or
+            forklift operations.
+          </p>
+
+          <ul class="mt-5 space-y-2 text-gray-700">
+            <li>✔ Skilled labour team</li>
+            <li>✔ Safe handling practices</li>
+            <li>✔ Forklift operations available</li>
+            <li>✔ Suitable for warehouses & factories</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICE 4: Transshipments ========== -->
+    <section id="transshipments" class="py-14">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="fade">
+          <h3 class="text-2xl font-bold">Transshipments</h3>
+          <p class="mt-3 text-gray-700">
+            Our dedicated transshipment team plans and executes timely transfers
+            so your cargo catches the earliest available schedules. We
+            coordinate closely with carriers and terminals to minimise dwell
+            time and avoid delays.
+          </p>
+
+          <ul class="mt-5 space-y-2 text-gray-700">
+            <li>✔ Fast, schedule-driven transfers</li>
+            <li>✔ Coordination with carriers & terminals</li>
+            <li>✔ Reduced dwell time & fewer delays</li>
+            <li>✔ Real-time status updates</li>
+          </ul>
+        </div>
+
+        <div class="flex justify-center">
+          <img
+            src="trans.png"
+            class="rounded-2xl shadow-lg fade w-full max-w-[260px] object-contain"
+            alt="Transshipment"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICE 5: Container Storage ========== -->
+    <section id="container-storage" class="bg-white py-14 shadow-inner">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="flex justify-center">
+          <img
+            src="cs.png"
+            class="rounded-2xl shadow-lg fade w-full max-w-[260px] object-contain"
+            alt="Container Storage"
+          />
+        </div>
+
+        <div class="fade">
+          <h3 class="text-2xl font-bold">Container Storage</h3>
+          <p class="mt-3 text-gray-700">
+            Our in-house container yard offers open-concept storage ideal for
+            heavy and bulk cargo. It is organized for efficient stacking and
+            retrieval with strict security controls and regular inspections.
+          </p>
+
+          <ul class="mt-5 space-y-2 text-gray-700">
+            <li>✔ Open-concept heavy & bulk storage</li>
+            <li>✔ Organized stacking for quick retrieval</li>
+            <li>✔ Secure access & perimeter controls</li>
+            <li>✔ Regular inspections & maintenance</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICE 6: Equipment Resources ========== -->
+    <section id="equipment" class="py-14">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="fade">
+          <h3 class="text-2xl font-bold">Our Equipment Resources</h3>
+          <p class="mt-3 text-gray-700">
+            We maintain an expanding fleet and modern handling equipment to
+            support all operations. Our machinery undergoes regular maintenance
+            and is operated by trained experts, ensuring efficiency and safety.
+          </p>
+
+          <ul class="mt-5 space-y-2 text-gray-700">
+            <li>✔ Prime movers, trailers & lifting tools</li>
+            <li>✔ Forklifts & reach stackers</li>
+            <li>✔ Scheduled maintenance cycles</li>
+            <li>✔ Trained operators</li>
+          </ul>
+        </div>
+
+        <div class="flex justify-center">
+          <img
+            src="HSCT_1.png"
+            class="rounded-2xl shadow-lg fade w-full max-w-[260px] object-contain"
+            alt="Equipment Resources"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICE 7: 14ft & 24ft Truck Delivery ========== -->
+    <section id="delivery" class="bg-white py-14 shadow-inner">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="flex justify-center">
+          <img
+            src="truck_14.png"
+            class="rounded-2xl shadow-lg fade w-full max-w-[260px] object-contain"
+            alt="Truck Delivery"
+          />
+        </div>
+
+        <div class="fade">
+          <h3 class="text-2xl font-bold">14ft & 24ft Truck Delivery</h3>
+          <p class="mt-3 text-gray-700">
+            All our delivery vehicles are equipped with GPS tracking for
+            real-time updates. Whether you require same-day or next-day
+            delivery, our fleet ensures reliable, efficient, and secure
+            transportation across Singapore.
+          </p>
+
+          <ul class="mt-5 space-y-2 text-gray-700">
+            <li>✔ GPS-tracked vehicles</li>
+            <li>✔ Same-day & next-day delivery</li>
+            <li>✔ Suitable for pallets, crates & mixed loads</li>
+            <li>✔ Secure, insured cargo movement</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXTRA SERVICES GRID ========== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <h3 class="text-3xl font-bold text-center fade mb-10">
+        Additional Support
+      </h3>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div
+          class="bg-white rounded-2xl shadow hover:-translate-y-2 transition p-6 text-center fade"
+        >
+          <img src="HSCT.png" class="rounded-lg h-40 w-full object-cover" />
+          <h4 class="font-semibold text-xl mt-4">Fleet Maintenance</h4>
+          <p class="text-gray-600 mt-2">
+            Regular checkups to ensure on-time, breakdown-free deliveries.
+          </p>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl shadow hover:-translate-y-2 transition p-6 text-center fade"
+        >
+          <img src="lod.png" class="rounded-lg h-40 w-full object-cover" />
+          <h4 class="font-semibold text-xl mt-4">Cargo Monitoring</h4>
+          <p class="text-gray-600 mt-2">
+            Real-time tracking and timely updates for every delivery.
+          </p>
+        </div>
+
+        <div
+          class="bg-white rounded-2xl shadow hover:-translate-y-2 transition p-6 text-center fade"
+        >
+          <img src="trans.png" class="rounded-lg h-40 w-full object-cover" />
+          <h4 class="font-semibold text-xl mt-4">Container Stuffing</h4>
+          <p class="text-gray-600 mt-2">
+            Expert handling and maximized space utilization.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-gray-900 text-gray-200 mt-12">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid md:grid-cols-3 gap-8"
+      >
+        <div>
+          <h2 class="text-xl font-bold mb-2">Paltrans Logistics</h2>
+          <p class="text-gray-400">
+            Trusted transportation & cargo handling partner.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-semibold mb-2">Quick Links</h3>
+          <ul class="space-y-2 text-gray-300">
+            <li><a href="index.html" class="hover:text-red-400">Home</a></li>
+            <li><a href="about.html" class="hover:text-red-400">About</a></li>
+            <li>
+              <a href="services.html" class="hover:text-red-400">Services</a>
+            </li>
+            <li>
+              <a href="contact.html" class="hover:text-red-400">Contact</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-semibold mb-2">Contact</h3>
+          <p class="text-gray-300">11 Tuas Bay Close<br />Singapore 636996</p>
+          <p class="mt-2 text-gray-300">📞 +65 6266 1173</p>
+          <p class="text-gray-300">📧 cs@paltrans.com.sg</p>
+        </div>
+      </div>
+
+      <div
+        class="text-center text-sm text-gray-500 py-4 border-t border-gray-800"
+      >
+        © <span id="year"></span> Paltrans Logistics Pte Ltd. All rights
+        reserved.
+      </div>
+    </footer>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script>
+      // current year
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // mobile menu toggle
+      document
+        .getElementById("menuBtn")
+        .addEventListener("click", () =>
+          document.getElementById("mobileMenu").classList.toggle("hidden")
+        );
+
+      // fade-in animation
+      document.addEventListener("DOMContentLoaded", () => {
+        const items = document.querySelectorAll(".fade");
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.style.opacity = 1;
+                entry.target.style.transform = "translateY(0)";
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+
+        items.forEach((el) => io.observe(el));
+      });
+    </script>
+  </body>
+</html>
